@@ -54,6 +54,7 @@ app:
   kafka:
     topics:
       appointment: appointment-topic
+      doctor: doctor-topic
 
 resilience4j:
   circuitbreaker:
